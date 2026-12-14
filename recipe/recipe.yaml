@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: handcalcs
-  version: "2.2.0"
+  version: "2.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/handcalcs-${{ version }}.tar.gz
-  sha256: 2f2dde50acb1f3c2c36d662f252a2b1b87913fca2871ba64d465ff3caeee9839
+  sha256: 373041d759fe2f4974f3a932176b1442b3d55cd06050ad3988007e828fe3081a
 
 build:
   number: 0
