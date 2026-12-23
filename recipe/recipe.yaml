@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: handcalcs
-  version: "2.3.1"
+  version: "2.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/handcalcs-${{ version }}.tar.gz
-  sha256: a5291cb1c5059a0c3ddaa3c9c927e5ec91f13986bfff09a6aaade49ab299eb71
+  sha256: f6fe285c11eb4c3a67f22d1d1400148d670e86e8725420979ee2449f8dec15f6
 
 build:
   number: 0
@@ -23,14 +23,11 @@ requirements:
     - python ${{ python_min }}.*
     - flit
   run:
-    - innerscope >=0.7.0
-    - more-itertools
-    - pyparsing
+    - innerscope >=0.8.0
     - python >=${{ python_min }}
-    - jinja2
-    - pfst
-    - platformdirs
-
+    - jinja2 >=3.1.6
+    - pfst >=0.3.2,<0.4
+    - platformdirs >=3.0.0
 tests:
   - python:
       imports:
